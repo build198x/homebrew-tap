@@ -1,25 +1,25 @@
 class Build198xAdf < Formula
   desc "Create, master, verify, and inspect Amiga ADF floppy disk images (OFS/FFS) — the standalone ADF tool."
   homepage "https://build198x.github.io"
-  version "0.2.17"
+  version "0.2.18"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.17/build198x-adf-aarch64-apple-darwin.tar.xz"
-      sha256 "7efb17bfd2ea6946a42edb64ae8b58bf1f0264ea9755fa67978ec52916bb4c13"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.18/build198x-adf-aarch64-apple-darwin.tar.xz"
+      sha256 "6b58e3475ab3cf3c1aa9753ef068b4a0e0fef3513f3b41ccdb5fb0bb45d3f0e7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.17/build198x-adf-x86_64-apple-darwin.tar.xz"
-      sha256 "200dad0a31ba0bbdd910383b342ccb12f13e4df410b74fdb6fcaeaf9ee5df539"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.18/build198x-adf-x86_64-apple-darwin.tar.xz"
+      sha256 "0a6a10ceb16bb31e9aa5440015dd2c59d0b1ef78f55ff960fe181d0b67d2593c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.17/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "18278ac89ce0df398967b47938c8b1f2bb43a76a8493bb0e2defc9286d925ee2"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.18/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e7b33d8c1edeccd87ce8621d92567405a2e2ab312fa786ff6d41fe0b4fd2c3f7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.17/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9e965e21578478869c6b65d4d70f31ee66429191b7c6d8bf318e390d3ea6f44f"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.2.18/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "27d2ca67764f6d222af0ad9d6dc0fbe806a4c6b1708227721496cbdaa025a741"
     end
   end
   license "GPL-2.0-or-later"
