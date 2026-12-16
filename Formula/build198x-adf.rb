@@ -1,25 +1,25 @@
 class Build198xAdf < Formula
   desc "Create, master, verify, and inspect Amiga ADF floppy disk images (OFS/FFS) — the standalone ADF tool."
   homepage "https://build198x.github.io"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.7.0/build198x-adf-aarch64-apple-darwin.tar.xz"
-      sha256 "e7c9383e7f1efac57148bcf191b34761c8394b6abd55b8714409f9b841f90482"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.8.0/build198x-adf-aarch64-apple-darwin.tar.xz"
+      sha256 "9be350fd08c23d20eaa8f3636ef8b9c480b45f6b9a849c6346884b1475bad20b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.7.0/build198x-adf-x86_64-apple-darwin.tar.xz"
-      sha256 "0afc45d2c0889ba1cbe127635f7a84fac8d2dfabbb018e81f9894017c35896b9"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.8.0/build198x-adf-x86_64-apple-darwin.tar.xz"
+      sha256 "bbc813747bf0bed6d97221966488bd9e62cfd6ebd7ddd1032210ea2ffd65f4e6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.7.0/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "586b1c9797080c7ae6f1aa7b294908de0c82db8ecacccbfc3c6935b5c8120862"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.8.0/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0926ea93f231643c67fe60f330e573ee12ca1b3c56e41961ac5dbad7393774ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.7.0/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b201bed882a7ba81bb8d5336ce02411dadb0631efbf424d5fd880a1b825ad9a0"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.8.0/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "49e07a6f17c2266661af084af9e7abe696bb6b64d0b4b61563d0f31f87f01f25"
     end
   end
   license "GPL-2.0-or-later"
