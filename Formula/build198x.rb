@@ -1,33 +1,30 @@
 class Build198x < Formula
   desc "The 198x family's build-tools pipeline — asset conversion, data packing, and media mastering for retro targets."
   homepage "https://build198x.github.io"
-  version "0.10.1"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-aarch64-apple-darwin.tar.xz"
-      sha256 "377de2de7d0c301e98049c1318419f435cfe91091ae72e0cb77386672770f985"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-x86_64-apple-darwin.tar.xz"
-      sha256 "51acd43b8c3f53e0662124c11044b3b22a3d69faa6a09eabf755336c8efcfe05"
-    end
+  version "0.11.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-aarch64-apple-darwin.tar.xz"
+    sha256 "4201250907d6337c0530b52babbfd8a21ec476ea0a61a76e8f7378d1c5676cb5"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "d25798d108ebc3ea4c5fc00de4649c399aa5827b1677ab4801c228cf2ff74fe6"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4189994fba1561352b70a9992156b3ec504ec9fe75cf7fb0875c08c8a3f505d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1f5bfd0c37b7b3c95d6b614c756d4439f75714661a59ad4da8612c773ba1caff"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9de954124b8cd8dac762df4ee3cadcc94ef6129fb95383adcb30be4f4d96961c"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-x86_64-apple-darwin.tar.xz"
+    disable! date: "2026-12-23", because: "no longer supports Intel Macs. The last version that does is 0.10.1: https://github.com/build198x/build198x/releases/tag/build198x-v0.10.1"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Build198x < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "build198x"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "build198x"
     end
     if OS.linux? && Hardware::CPU.arm?
