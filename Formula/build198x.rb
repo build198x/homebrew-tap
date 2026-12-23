@@ -1,25 +1,25 @@
 class Build198x < Formula
   desc "The 198x family's build-tools pipeline — asset conversion, data packing, and media mastering for retro targets."
   homepage "https://build198x.github.io"
-  version "0.9.1"
+  version "0.10.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.9.1/build198x-aarch64-apple-darwin.tar.xz"
-      sha256 "622d20ff589dc697f5050df8968655f5235d56ba88b355c87baae836889673ce"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-aarch64-apple-darwin.tar.xz"
+      sha256 "377de2de7d0c301e98049c1318419f435cfe91091ae72e0cb77386672770f985"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.9.1/build198x-x86_64-apple-darwin.tar.xz"
-      sha256 "18697a4161a251264112261089f1bbb76586a1f1b5aa4758988b762ce5d82362"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-x86_64-apple-darwin.tar.xz"
+      sha256 "51acd43b8c3f53e0662124c11044b3b22a3d69faa6a09eabf755336c8efcfe05"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.9.1/build198x-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f290747e4e372e1027edefa5b2aecf69e5027f7bb3c9b8f2c8d8a256ed3a1fda"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d25798d108ebc3ea4c5fc00de4649c399aa5827b1677ab4801c228cf2ff74fe6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.9.1/build198x-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a30168969a519ca1ce10c3457cff7452bd48fcd4c31614318edc659a1d5c8279"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.10.1/build198x-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1f5bfd0c37b7b3c95d6b614c756d4439f75714661a59ad4da8612c773ba1caff"
     end
   end
   license "GPL-2.0-or-later"
