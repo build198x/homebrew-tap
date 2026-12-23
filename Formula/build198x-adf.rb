@@ -1,33 +1,30 @@
 class Build198xAdf < Formula
   desc "Create, master, verify, and inspect Amiga ADF floppy disk images (OFS/FFS) — the standalone ADF tool."
   homepage "https://build198x.github.io"
-  version "0.10.1"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.10.1/build198x-adf-aarch64-apple-darwin.tar.xz"
-      sha256 "144c940e232d3843345b99784c7a952515cb3bedb4723f34ca262ff8ad101cb2"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.10.1/build198x-adf-x86_64-apple-darwin.tar.xz"
-      sha256 "8e2e81b32b93b7389d97b1776a0ccc73801588b6de6d127ad20127cea24ba5a3"
-    end
+  version "0.11.0"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.11.0/build198x-adf-aarch64-apple-darwin.tar.xz"
+    sha256 "cd389ba18bc0af23f640a0138985a8282e18216f64fa267327f8809335f98a14"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.10.1/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "97598808c1d09b221331627220621f452cebd42203e7cf2442e46d142f41e015"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.11.0/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ae37eee2e58d6066fb64fa93c019269cf36ab231a31b24377e433b03102bcb27"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.10.1/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "46a95dc829cb50301a14a0234eadcb1c1f1a382e4877fe0ea1218419e0f49b70"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.11.0/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6d8a06df3927aecc18578b4eab5cd05435abd8eb8082593e6a98e2f986aff668"
     end
   end
   license "GPL-2.0-or-later"
+  if OS.mac? && Hardware::CPU.intel?
+    url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.10.1/build198x-adf-x86_64-apple-darwin.tar.xz"
+    disable! date: "2026-12-23", because: "no longer supports Intel Macs. The last version that does is 0.10.1: https://github.com/build198x/build198x/releases/tag/build198x-adf-v0.10.1"
+  end
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
     "x86_64-pc-windows-gnu":     {},
     "x86_64-unknown-linux-gnu":  {},
   }.freeze
@@ -49,9 +46,6 @@ class Build198xAdf < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "build198x-adf"
-    end
-    if OS.mac? && Hardware::CPU.intel?
       bin.install "build198x-adf"
     end
     if OS.linux? && Hardware::CPU.arm?
