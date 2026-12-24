@@ -1,19 +1,19 @@
 class Build198x < Formula
   desc "The 198x family's build-tools pipeline — asset conversion, data packing, and media mastering for retro targets."
   homepage "https://build198x.github.io"
-  version "0.11.0"
+  version "0.11.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-aarch64-apple-darwin.tar.xz"
-    sha256 "4201250907d6337c0530b52babbfd8a21ec476ea0a61a76e8f7378d1c5676cb5"
+    url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.1/build198x-aarch64-apple-darwin.tar.xz"
+    sha256 "e27b5ffda30eb0b093da89d498f8b6f089e902f88e92de8970f8020f57d9e442"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4189994fba1561352b70a9992156b3ec504ec9fe75cf7fb0875c08c8a3f505d0"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.1/build198x-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "eaff28581d1ee03dfcfd98201c014add1a80f350a0e53df72d462418c0aa950f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.0/build198x-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9de954124b8cd8dac762df4ee3cadcc94ef6129fb95383adcb30be4f4d96961c"
+      url "https://github.com/build198x/build198x/releases/download/build198x-v0.11.1/build198x-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "55f6376bec4dc014ebe3c8a34a8ff0d28226e7ac3d561c4d9562d9a06c228f69"
     end
   end
   license "GPL-2.0-or-later"
