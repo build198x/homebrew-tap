@@ -1,19 +1,19 @@
 class Build198xAdf < Formula
   desc "Create, master, verify, and inspect Amiga ADF floppy disk images (OFS/FFS) — the standalone ADF tool."
   homepage "https://build198x.github.io"
-  version "0.12.0"
+  version "0.12.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.0/build198x-adf-aarch64-apple-darwin.tar.xz"
-    sha256 "bf94c770c6176d5e34a4fb771f33dae56c55f152d018533cfd738c9062b9464b"
+    url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.1/build198x-adf-aarch64-apple-darwin.tar.xz"
+    sha256 "72b93b17d545733fad4af0d944b97880d1495a9646ff441dfb08ec3a18c63660"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.0/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "de375e58404589453919fc4594f9d7747c6ed186d8c23ccee4c433e23c390755"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.1/build198x-adf-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "cc29d186a841734bcddc7fe457d08f418ba678b1e94a0c20fd615da018a596c8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.0/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "770a62c8b1652e38a6673d7142ab5a24b7650f44f57ff52c75b5214bfd33f624"
+      url "https://github.com/build198x/build198x/releases/download/build198x-adf-v0.12.1/build198x-adf-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a0caec5610b140ee93a9006c05cfdaa61c3ba61700c33c48d4dcf7f48cdc63cc"
     end
   end
   license "GPL-2.0-or-later"
